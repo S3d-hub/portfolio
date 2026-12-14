@@ -29,6 +29,26 @@ INSERT INTO `certifications` VALUES
 (1,'AWS Certified Cloud Practitioner','Amazon Web Services','aws-badge.png','https://www.credly.com/badges/110d5012-de7c-4e03-bafc-dd4c2f4784d8');
 /*!40000 ALTER TABLE `certifications` ENABLE KEYS */;
 UNLOCK TABLES;
+DROP TABLE IF EXISTS `highlights`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8mb4 */;
+CREATE TABLE `highlights` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `label` varchar(50) NOT NULL,
+  `value` varchar(100) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+LOCK TABLES `highlights` WRITE;
+/*!40000 ALTER TABLE `highlights` DISABLE KEYS */;
+INSERT INTO `highlights` VALUES
+(1,'Studying','University of Ha\'il'),
+(2,'Graduating','2027'),
+(3,'Certified','AWS Cloud Practitioner'),
+(4,'Hackathon','JadaThon Ha\'il');
+/*!40000 ALTER TABLE `highlights` ENABLE KEYS */;
+UNLOCK TABLES;
 DROP TABLE IF EXISTS `profile`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8mb4 */;
@@ -46,6 +66,7 @@ CREATE TABLE `profile` (
   `github` varchar(255) NOT NULL DEFAULT '',
   `cv_file` varchar(150) NOT NULL DEFAULT '',
   `contact_text` text NOT NULL,
+  `about_lead` varchar(255) NOT NULL DEFAULT '',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
@@ -53,7 +74,7 @@ CREATE TABLE `profile` (
 LOCK TABLES `profile` WRITE;
 /*!40000 ALTER TABLE `profile` DISABLE KEYS */;
 INSERT INTO `profile` VALUES
-(1,'Saad','Software Engineering Student','Software engineer focused on cloud computing. I design databases and build the web apps that run on them.','I\'m a Software Engineering student. On my own I built a training management system on Odoo and this portfolio in plain PHP and MySQL, and I hold the AWS Certified Cloud Practitioner certification. I learn best by building a project end to end, from the database to the live site.','https://www.linkedin.com/in/saad-alsubaie-6595a8268/','profile.jpg','AlSubaie','سعد السبيعي','s3dwd503@gmail.com','https://github.com/S3d-hub','Saad_AlSubaie_CV.pdf','I\'m interested in learning, collaborating on software projects, and exploring professional opportunities in software engineering and cloud computing.');
+(1,'Saad','Software Engineering Student','Software engineer focused on cloud computing. I design databases and build the web apps that run on them.','I\'m a Software Engineering student at the University of Ha\'il. I built Tadrib Guide on my own with Odoo 19, and this portfolio in plain PHP and MySQL. At the JadaThon hackathon in Ha\'il, my team built Namaa, a smart irrigation platform. I hold the AWS Certified Cloud Practitioner certification, and my next step is building real projects on AWS.','https://www.linkedin.com/in/saad-alsubaie-6595a8268/','profile.jpg','Al-Subaie','سعد السبيعي','s3dwd503@gmail.com','https://github.com/S3d-hub','Saad_AlSubaie_CV.pdf','I\'m interested in learning, collaborating on software projects, and exploring professional opportunities in software engineering and cloud computing.','I like to build a project all the way through, from the first table in the database to the page you are reading now.');
 /*!40000 ALTER TABLE `profile` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `projects`;

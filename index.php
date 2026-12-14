@@ -20,6 +20,9 @@ while ($project = mysqli_fetch_assoc($projects_result)) {
 
 $project_count = count($projects);
 
+$highlights_sql = "SELECT * FROM highlights ORDER BY id";
+$highlights_result = mysqli_query($conn, $highlights_sql);
+
 $cert_sql = "SELECT * FROM certifications";
 $cert_result = mysqli_query($conn, $cert_sql);
 
@@ -58,7 +61,7 @@ $full_name = trim($row["name"] . " " . $row["last_name"]);
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 
-    <link rel="stylesheet" href="style.css?v=13">
+    <link rel="stylesheet" href="style.css?v=14">
 
     <link rel="icon" href="favicon.svg">
 </head>
@@ -308,11 +311,40 @@ $full_name = trim($row["name"] . " " . $row["last_name"]);
 
             <div class="about-head">
 
-                <h2 class="title">About</h2>
+                <div class="about-side">
 
-                <p class="about-lead">
-                    <?php echo htmlspecialchars($row["bio"]); ?>
-                </p>
+                    <h2 class="title">About</h2>
+
+                    <dl class="facts">
+
+                        <?php
+                        while ($highlight = mysqli_fetch_assoc($highlights_result)) {
+                        ?>
+
+                            <div class="fact">
+                                <dt><?php echo htmlspecialchars($highlight["label"]); ?></dt>
+                                <dd><?php echo htmlspecialchars($highlight["value"]); ?></dd>
+                            </div>
+
+                        <?php
+                        }
+                        ?>
+
+                    </dl>
+
+                </div>
+
+                <div class="about-text">
+
+                    <p class="about-big">
+                        <?php echo htmlspecialchars($row["about_lead"]); ?>
+                    </p>
+
+                    <p class="about-lead">
+                        <?php echo htmlspecialchars($row["bio"]); ?>
+                    </p>
+
+                </div>
 
             </div>
 

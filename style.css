@@ -495,12 +495,48 @@ img {
     align-items: start;
 }
 
+.about-big {
+    font-family: var(--font);
+    font-weight: 600;
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--text);
+    max-width: 24ch;
+}
+
 .about-lead {
-    font-size: clamp(18px, 1.6vw, 21px);
-    line-height: 1.6;
-    letter-spacing: -0.01em;
-    color: #e3e7ef;
-    max-width: 38ch;
+    margin-top: 28px;
+    font-size: clamp(17px, 1.4vw, 19px);
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 52ch;
+}
+
+.facts {
+    margin: 40px 0 0;
+    border-top: 1px solid var(--line);
+}
+
+.fact {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.fact dt {
+    font-family: var(--code);
+    font-size: 13px;
+    color: var(--teal);
+}
+
+.fact dd {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: right;
 }
 
 .skills {
