@@ -44,9 +44,7 @@ LOCK TABLES `highlights` WRITE;
 /*!40000 ALTER TABLE `highlights` DISABLE KEYS */;
 INSERT INTO `highlights` VALUES
 (1,'Studying','University of Ha\'il'),
-(2,'Graduating','2027'),
-(3,'Certified','AWS Cloud Practitioner'),
-(4,'Hackathon','JadaThon Ha\'il');
+(2,'Graduating','2027');
 /*!40000 ALTER TABLE `highlights` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `profile`;
