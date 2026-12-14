@@ -74,7 +74,7 @@ LOCK TABLES `projects` WRITE;
 /*!40000 ALTER TABLE `projects` DISABLE KEYS */;
 INSERT INTO `projects` VALUES
 (1,'Tadrib Guide','A cooperative training management system I built on my own with Odoo 19. It tracks students, training companies, applications, training periods and weekly reports, with dashboards for the training office and a right-to-left interface.','https://github.com/S3d-hub/tadrib-guide','Odoo 19, Python, PostgreSQL, XML','tadrib-guide.png'),
-(3,'This portfolio','The site you are on. Every section is loaded from a MySQL database through PHP, and it runs on free hosting with its own online database.','','PHP, MySQL, HTML, CSS','portfolio.png');
+(3,'This portfolio','The site you are on. Every section is loaded from a MySQL database through PHP, and it runs on free hosting with its own online database.','https://github.com/S3d-hub/portfolio','PHP, MySQL, HTML, CSS, JavaScript','portfolio.png');
 /*!40000 ALTER TABLE `projects` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `skills`;
@@ -93,9 +93,9 @@ LOCK TABLES `skills` WRITE;
 /*!40000 ALTER TABLE `skills` DISABLE KEYS */;
 INSERT INTO `skills` VALUES
 (1,'CLOUD','Cloud Computing','AWS Certified Cloud Practitioner. I know the core AWS services, security and pricing, and I\'m moving toward hands-on cloud projects.'),
-(2,'WEB','Web Development','HTML, CSS, JavaScript and PHP. I write PHP without frameworks using MVC, with login, form validation and protection against XSS and CSRF.'),
+(2,'WEB','Web Development','HTML, CSS, JavaScript and PHP. I build responsive pages that work on any screen and connect them to a database with PHP, like this portfolio.'),
 (3,'PROGRAMMING','Python','Python fundamentals, which I used to build the Odoo modules behind Tadrib Guide.'),
-(4,'DATABASE','Databases','MySQL and PostgreSQL. Designing tables, writing SQL and connecting them to PHP with prepared statements.');
+(4,'DATABASE','Databases','MySQL and PostgreSQL. Designing tables, writing SQL and connecting them to PHP and Odoo.');
 /*!40000 ALTER TABLE `skills` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
