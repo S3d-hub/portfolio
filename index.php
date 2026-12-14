@@ -45,6 +45,15 @@ $full_name = trim($row["name"] . " " . $row["last_name"]);
     <meta name="description"
           content="<?php echo htmlspecialchars($row["headline"]); ?>">
 
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="<?php echo htmlspecialchars($full_name); ?> | Software Engineering">
+    <meta property="og:description" content="<?php echo htmlspecialchars($row["headline"]); ?>">
+    <meta property="og:url" content="https://<?php echo htmlspecialchars($_SERVER["HTTP_HOST"]); ?>/">
+    <meta property="og:image" content="https://<?php echo htmlspecialchars($_SERVER["HTTP_HOST"]); ?>/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
